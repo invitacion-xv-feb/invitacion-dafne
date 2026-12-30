@@ -18,7 +18,7 @@
         family: '',
         guests: [],
         storageKey: 'xv-rsvp-v1',
-        rsvpDeadline: '2026-12-20T23:59:59'
+        rsvpDeadline: '2027-02-20T23:59:59'
     };
 
     /* ---------- Personalización desde la URL ----------
